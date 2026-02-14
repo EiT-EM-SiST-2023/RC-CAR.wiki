@@ -20,7 +20,7 @@ Napięcie 16~V z BMS jest wtedy redukowane do 5V RMS.
 na `Enable` na mostkach ma być podłączone `5V` ze stabilizatora `LM7805` płytki
 
 ## IR NEC reciever 
-Ma podłączone napięcie 5V na pullup**
+Ma podłączone napięcie 5V na pullup
 
 ## Płytka
 Płytka jest zasilana ze stabilizatora napięcia `LM7805` podłączonego na `output 5V` `Arduino`
