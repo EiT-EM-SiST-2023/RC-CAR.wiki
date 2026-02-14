@@ -1,0 +1,1 @@
+-# copyright PZP wszystkie prawa sprzedane na rezystory 0.1%.
