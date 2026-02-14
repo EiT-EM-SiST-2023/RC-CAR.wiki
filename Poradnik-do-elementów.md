@@ -1,1 +1,2 @@
-Trzeba być tym 0.1%
+Bom jest zablokowany dla nadludzi i nikt nie ma do niego dostępu
+poza Raskolnikowem
