@@ -3,7 +3,8 @@ Musisz być lvl 108 żeby obejrzeć ten plik.
 
 # Schemat elektryczny układu
 
-<img alt="image" src="https://github.com/user-attachments/assets/9c9a2053-5da8-43d0-a635-9f1ff5b7316c" />
+<img alt="Circuit Schematic" src="https://github.com/user-attachments/assets/9c9a2053-5da8-43d0-a635-9f1ff5b7316c" />\
 
-- Na lewo jest moduł zasilający pilot
-- Na prawo jest moduł `Mostków H`, `Zasilania` i główne sterowanie układu. 
+Główne części układu:
+- Na lewo moduł zasilający pilot
+- Na prawo moduł `Mostków H`, `Zasilania` i główne sterowanie układu. 
