@@ -18,4 +18,4 @@ Mostki są zasilane BMS'em za pomocą PWM'a o wypełnieniu 35%
 - `Enable` na mostkach ma być podłączone pod `5V` ze stabilizatora `LM7805` płytki
 
 ### Płytka jest zasilana ze stabilizatora napięcia `LM7805` podłączonego na `output 5V` `Arduino`
-  - Nie zaleca się takiego rozwiązania i zmiast tego powinno się zasilić płytkę poprzez `input 7V` 
+Nie zaleca się takiego rozwiązania i zmiast tego powinno się zasilić płytkę poprzez `input 7V` 
