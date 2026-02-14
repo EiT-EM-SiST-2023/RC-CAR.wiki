@@ -12,10 +12,9 @@ Pomiędzy masą `BMS` a `Arduino` włączono rezystor **220 Ω**, **konieczny do
 Istotne jest to by nie było tam zwarcia.
 
 ## Zasilanie
-### Mostki 
-Mostki są zasilane BMS'em za pomocą PWM'a o wypełnieniu 35%**
-Napięcie 16~V z BMS jest wtedy redukowane do 5V RMS.
->Nie jest to dobre rozwiązanie jeżeli użyte silniki są bardzo wrażliwe na przepięcia.
+### Mostki H
+Mostki H są zasilane bezpośrednio z BMS ( 18650 Li-Ion x 4 ==> 16~V) i działają w zakresie 6 - 27 V
+Sterowane są PWM o wypełnieniu 35% by z 16V otrzymać 5V RMS, które zasila silniki.
 
 na `Enable` na mostkach ma być podłączone `5V` ze stabilizatora `LM7805` płytki
 
