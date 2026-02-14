@@ -1,2 +1,2 @@
-Bom jest zablokowany dla nadludzi i nikt nie ma do niego dostępu
+Bom jest zablokowany i dostępny tylko dla nadludzi więc nikt nie ma do niego dostępu
 poza Raskolnikowem
