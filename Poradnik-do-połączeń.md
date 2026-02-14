@@ -13,5 +13,5 @@ Istotne jest to by nie było tam zwarcia.
 
 ## Zasilanie
 - Mostki są zasilane BMS'em
-- Płytka jest zasilana ze stabilizatora napięcia LM7805 podłączonego na `output 5V` arduino
+- Płytka jest zasilana ze stabilizatora napięcia `LM7805` podłączonego na `output 5V` arduino
   - Nie zaleca się takiego rozwiązania i zmiast tego powinno się zasilić płytkę poprzez `input 7V` 
