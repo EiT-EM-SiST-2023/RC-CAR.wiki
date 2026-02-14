@@ -11,3 +11,7 @@ Pomiędzy masą `BMS` a `Arduino` włączono rezystor **220 Ω**, **konieczny do
 - Zamiast 220 Ω można dać rezystor o innej wartości np. 50,100 lub 400 Ω itp. 
 Istotne jest to by nie było tam zwarcia.
 
+## Zasilanie
+- Mostki są zasilane BMS'em
+- Płytka jest zasilana ze stabilizatora napięcia LM7805 podłączonego na `output 5V` arduino
+  - Nie zaleca się takiego rozwiązania i zmiast tego powinno się zasilić płytkę poprzez `input 7V` 
