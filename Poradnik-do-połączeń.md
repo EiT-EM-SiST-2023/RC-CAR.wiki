@@ -7,7 +7,7 @@ Główne części układu:
 - Na prawo moduł `Mostków H`, `Zasilania` i `główne sterowanie układu` 
 
 ## UWAGA
-Pomiędzy masą `BMS` a `Arduino` jest rezystor **220 Ω** KONIECZNY do poprawnego działania układu
+Pomiędzy masą `BMS` a `Arduino` włączono rezystor **220 Ω**, **konieczny do działania układu.**
 - Zamiast 220 Ω można dać rezystor o innej wartości np. 50,100 lub 400 Ω itp. 
 Istotne jest to by nie było tam zwarcia.
 
