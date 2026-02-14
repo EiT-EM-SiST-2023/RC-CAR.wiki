@@ -14,7 +14,7 @@ Istotne jest to by nie było tam zwarcia.
 ## Zasilanie
 ### Mostki 
 Mostki są zasilane BMS'em za pomocą PWM'a o wypełnieniu 35%**
-Napięcie 16~V z BMS jest wtedy redukowane do 5V RMS.\
+Napięcie 16~V z BMS jest wtedy redukowane do 5V RMS.
 >Nie jest to dobre rozwiązanie jeżeli użyte silniki są bardzo wrażliwe na przepięcia.
 
 na `Enable` na mostkach ma być podłączone `5V` ze stabilizatora `LM7805` płytki
