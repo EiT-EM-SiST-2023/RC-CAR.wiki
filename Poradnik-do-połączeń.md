@@ -7,4 +7,4 @@ Musisz być lvl 108 żeby obejrzeć ten plik.
 
 Główne części układu:
 - Na lewo moduł zasilający pilot
-- Na prawo moduł `Mostków H`, `Zasilania` i główne sterowanie układu. 
+- Na prawo moduł `Mostków H`, `Zasilania` i `główne sterowanie układu` 
