@@ -16,7 +16,7 @@ Mostki są zasilane BMS'em za pomocą PWM'a o wypełnieniu 35%
 - Napięcie 16~V z BMS jest wtedy redukowane do 5V RMS.
   - Nie jest to dobre rozwiązanie jeżeli użyte silniki są bardzo wrażliwe na przepięcia.
 
-`Enable` na mostkach ma być podłączone pod `5V` ze stabilizatora `LM7805` 
+**`Enable`** na mostkach ma być podłączone pod `5V` ze stabilizatora `LM7805` płytki
 
 Płytka jest zasilana ze stabilizatora napięcia `LM7805` podłączonego na `output 5V` `Arduino`
   - Nie zaleca się takiego rozwiązania i zmiast tego powinno się zasilić płytkę poprzez `input 7V` 
