@@ -1,6 +1,6 @@
 # Schemat elektryczny układu
 
-<img alt="Circuit Schematic" src="https://github.com/user-attachments/assets/9c9a2053-5da8-43d0-a635-9f1ff5b7316c" />
+<img alt="image" src="https://github.com/user-attachments/assets/081cafd4-546e-4748-a6e2-5ecd979da68c" />
 
 ### Główne części układu:
 - Na lewo moduł zasilający pilot
