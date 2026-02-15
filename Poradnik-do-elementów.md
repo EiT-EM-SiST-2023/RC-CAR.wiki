@@ -9,7 +9,7 @@ Botland.pl | Rezystor 200R | 1 | Do czujnika | THT | -
 Botland.pl | Rezystor 10k | 1 | Do czujnika | THT | -
 Botland.pl | Rezystor 10R | 1 | Rezystor szeregowy diod IR | THT | -
 Botland.pl | Kable | 25 | Kable połączeniowe | Pin | -
-- | akumulator li-ion | 7 | Zasilanie | 13400 | -
+######## | akumulator li-ion | 7 | Zasilanie | 13400 | -
 Botland.pl | Dioda IR | 3 | Diody nadawcze | THT | -
 Kuonshun | Motor Smart Robot Car Chassis Kit | 2 | Kit ramy samochodu | - | -
 Botland.pl | BTS7960 | 2 | Mostek H | - | Do sterowania silnikami
