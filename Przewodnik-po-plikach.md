@@ -18,17 +18,18 @@ Zwiększenie lub zmniejszenie wartości `SPEED_PERCENT` odpowiednio zmieni pręd
 
 ### Autko ściąga na lewo lub prawo?
 ```C
-            if (f.command == CMD_FORWARD) {
-                motor_set_target(+SPEED_PERCENT, +SPEED_PERCENT);
-            } else if (f.command == CMD_BACKWARD) {
-                motor_set_target(-SPEED_PERCENT, -SPEED_PERCENT);
-            } else if (f.command == CMD_LEFT) {
-                // obrót w miejscu
-                motor_set_target(-SPEED_PERCENT, +SPEED_PERCENT);
-            } else if (f.command == CMD_RIGHT) {
-                motor_set_target(+SPEED_PERCENT, -SPEED_PERCENT);
-            } else if (f.command == CMD_STOP) {
-                motor_set_target(0, 0);
+if (f.command == CMD_FORWARD) {
+  motor_set_target(+SPEED_PERCENT, +SPEED_PERCENT);
+  } else if (f.command == CMD_BACKWARD) {
+    motor_set_target(-SPEED_PERCENT, -SPEED_PERCENT);
+  } else if (f.command == CMD_LEFT) {
+    // obrót w miejscu
+    motor_set_target(-SPEED_PERCENT, +SPEED_PERCENT);
+  } else if (f.command == CMD_RIGHT) {
+    motor_set_target(+SPEED_PERCENT, -SPEED_PERCENT);
+  } else if (f.command == CMD_STOP) {
+    motor_set_target(0, 0);
+}
 ```
 Należy ustawić dla każdej komendy (poza `STOP`) po lewej lub prawej stronie (zależnie w jakim kierunku ściąga autko) mnożnik zmniejszający prędkość dla silników po danej stronie autka.
 
