@@ -53,7 +53,8 @@ Jeżeli autko ściąga w bok (lewo lub prawo) mimo że ma jechać prosto
 ```
 Tutaj można ustawić 
 ```C
-g_right.current = new_right * 0.95
+g_right.current = new_right * 0.95;
+lub
+g_left.current = new_left * 0.95;
 ```
-W celu zmniejszenia prędkości silników po np. Prawej stronie autka
-> analogicznie do lewej strony
+W celu zmniejszenia prędkości silników po `prawej` lub `lewej` stronie autka.
