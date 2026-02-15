@@ -8,5 +8,5 @@ Tutaj znajdują się zmienne ``komend pilota``
 #define CMD_STOP      0x44
 ```
 które **trzeba** zmienić na komendy swojego pilota. 
-- Proces został opisany w ReadMe.md [Co jak nie zna się własnych komend pilota?](RC-CAR#ir_sub?raw=true)
+- Proces został opisany w ReadMe.md [Co jak nie zna się własnych komend pilota?](/RC-CAR#ir_sub?raw=true)
 
