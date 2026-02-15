@@ -39,7 +39,7 @@ if (f.command == CMD_FORWARD) {
   motor_set_target(+SPEED_PERCENT, +SPEED_PERCENT * 0.95);
 ```
 Sprawi, że jadąc prosto, autko będzie delikatnie skręcać w prawo.
-> warto dać ten mnożnik w reszcie sterów po to by było równomierna prędkość silniczków po obu stronach.
+> warto dać ten mnożnik w reszcie sterów po to by była równomierna prędkość silniczków po obu stronach.
 
 ## [motor_control.h](https://github.com/EiT-EM-SiST-2023/RC-CAR/blob/main/motor_control.h)
 ### Zmiana tempa przyśpieszania Autka
