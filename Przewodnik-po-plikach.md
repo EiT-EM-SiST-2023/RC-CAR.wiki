@@ -40,7 +40,7 @@ Pierwsze dwie linijki odpowiadają za tempo przyśpieszania
 ```
 Jeżeli autko zamiast do przodu jedzie do tyłu, to zamień wartości `0u` na `1u`
 
-## motor_control.c
+## [motor_control.c](https://github.com/EiT-EM-SiST-2023/RC-CAR/blob/main/motor_control.c)
 Jeżeli autko ściąga w bok (lewo lub prawo) mimo że ma jechać prosto
 ```C
     if (new_left != g_left.current) {
