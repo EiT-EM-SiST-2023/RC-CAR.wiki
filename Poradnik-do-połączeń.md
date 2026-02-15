@@ -12,7 +12,7 @@ Pomiędzy masą `BMS` a `Arduino` włączono rezystor **220 Ω**, **konieczny do
 Istotne jest to by nie było tam zwarcia.
 
 ## Zasilanie
-Całe urządzenie zasilane jest z 4 akumulatorów litowo-jonowych 13400 podłączonych do stabilizatora LM7812.
+Całe urządzenie zasilane jest z 4 akumulatorów litowo-jonowych 13400 podłączonych do stabilizatora `LM7812`.
 ## Płytka
 Płytka jest zasilana ze stabilizatora napięcia `LM7805` podłączonego na `output 5V` `Arduino`
 > Wykonawca nie zaleca takiego rozwiązania, płytkę powinno zasilać się poprzez pin `V_in` z wbudowanym stabilizatorem.
