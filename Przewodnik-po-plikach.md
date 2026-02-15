@@ -14,7 +14,7 @@ które **trzeba** zmienić na komendy swojego pilota.
 ```C
 #define SPEED_PERCENT  35
 ```
-Zwiększenie lub zmniejszenie wartości odpowiednio zmieni prędkość jazdy autka
+Zwiększenie lub zmniejszenie wartości `SPEED_PERCENT` odpowiednio zmieni prędkość jazdy autka
 
 ## [motor_control.h](https://github.com/EiT-EM-SiST-2023/RC-CAR/blob/main/motor_control.h)
 ### Zmiana tempa przyśpieszania Autka
