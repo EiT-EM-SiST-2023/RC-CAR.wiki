@@ -10,6 +10,12 @@ Tutaj znajdują się zmienne ``komend pilota``
 które **trzeba** zmienić na komendy swojego pilota. 
 - Proces został opisany w ReadMe.md [Co jak nie zna się własnych komend pilota?](https://github.com/EiT-EM-SiST-2023/RC-CAR#idk_subsection)
 
+### Zmiana prędkości autka
+```C
+#define SPEED_PERCENT  35
+```
+Zwiększenie lub zmniejszenie wartości odpowiednio zmieni prędkość jazdy autka
+
 ## [motor_control.h](https://github.com/EiT-EM-SiST-2023/RC-CAR/blob/main/motor_control.h)
 ### Zmiana tempa przyśpieszania Autka
 ```C
