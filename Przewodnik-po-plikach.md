@@ -23,7 +23,7 @@ dla jasności, 5u nie oznacza "5 mikro" ani "5 mikrosekund". To tylko sposób za
 Pierwsze dwie linijki odpowiadają za tempo przyśpieszania
 - Pierwsza linijka opisuje stopniowe zwiększanie przyśpieszenia. Im większa wartość tym większe skoki prędkości co każdą ramkę i zwiększenie przyśpieszenia
   - Ale równocześnie zwiększa to ryzyko przepięć
-- Druga linijka opisuje co ile `ms` wykonuje się zwiększenie przyśpieszenia. Im większa wartość tym bardziej oddalone są od siebie ramki zwiększające przyśpieszenie i tym wolniejsze przyśpieszenie
+- Druga linijka opisuje co ile `ms` wykonuje się zwiększenie przyśpieszenia. Im większa wartość tym bardziej oddalone są od siebie ramki i tym wolniejsze przyśpieszenie
 
 W praktyce **stosować większy interwał ramki `MOTOR_RAMP_STEP_PERCENT` i małą wartość zwiększania przyśpieszenia `MOTOR_RAMP_INTERVAL_MS` z każdą ramką**. To powinno dać najgładsze przyśpieszenie
 
