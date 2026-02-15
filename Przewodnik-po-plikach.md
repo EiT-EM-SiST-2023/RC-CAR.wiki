@@ -16,6 +16,30 @@ które **trzeba** zmienić na komendy swojego pilota.
 ```
 Zwiększenie lub zmniejszenie wartości `SPEED_PERCENT` odpowiednio zmieni prędkość jazdy autka
 
+### Autko ściąga na lewo lub prawo?
+```C
+            if (f.command == CMD_FORWARD) {
+                motor_set_target(+SPEED_PERCENT, +SPEED_PERCENT);
+            } else if (f.command == CMD_BACKWARD) {
+                motor_set_target(-SPEED_PERCENT, -SPEED_PERCENT);
+            } else if (f.command == CMD_LEFT) {
+                // obrót w miejscu
+                motor_set_target(-SPEED_PERCENT, +SPEED_PERCENT);
+            } else if (f.command == CMD_RIGHT) {
+                motor_set_target(+SPEED_PERCENT, -SPEED_PERCENT);
+            } else if (f.command == CMD_STOP) {
+                motor_set_target(0, 0);
+```
+Należy ustawić dla każdej komendy (poza `STOP`) po lewej lub prawej stronie (zależnie w jakim kierunku ściąga autko) mnożnik zmniejszający prędkość dla silników po danej stronie autka.
+
+np.
+```C
+if (f.command == CMD_FORWARD) {
+  motor_set_target(+SPEED_PERCENT, +SPEED_PERCENT * 0.95);
+```
+Sprawi, że jadąc prosto, autko będzie delikatnie skręcać w prawo.
+> warto dać ten mnożnik w reszcie sterów po to by było równomierna prędkość silniczków po obu stronach.
+
 ## [motor_control.h](https://github.com/EiT-EM-SiST-2023/RC-CAR/blob/main/motor_control.h)
 ### Zmiana tempa przyśpieszania Autka
 ```C
@@ -39,20 +63,3 @@ Pierwsze dwie linijki odpowiadają za tempo przyśpieszania
 #define MOTOR_RIGHT_INVERT        0u
 ```
 Jeżeli autko zamiast do przodu jedzie do tyłu, to zamień wartości `0u` na `1u`
-
-## [motor_control.c](https://github.com/EiT-EM-SiST-2023/RC-CAR/blob/main/motor_control.c)
-Jeżeli autko ściąga w bok (lewo lub prawo) mimo że ma jechać prosto
-```C
-    if (new_left != g_left.current) {
-        g_left.current = new_left;
-        apply_side_left(g_left.current);
-    }
-    if (new_right != g_right.current) {
-        g_right.current = new_right;
-        apply_side_right(g_right.current);
-```
-To można ustawić przykładowo
-```C
-g_right.current = new_right * 0.95;
-```
-W celu zmniejszenia prędkości silników po `prawej` stronie autka, jeżeli np. ściąga je w prawo.
