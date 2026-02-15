@@ -39,3 +39,21 @@ Pierwsze dwie linijki odpowiadają za tempo przyśpieszania
 #define MOTOR_RIGHT_INVERT        0u
 ```
 Jeżeli autko zamiast do przodu jedzie do tyłu, to zamień wartości `0u` na `1u`
+
+## motor_control.c
+Jeżeli autko ściąga w bok (lewo lub prawo) mimo że ma jechać prosto
+```C
+    if (new_left != g_left.current) {
+        g_left.current = new_left;
+        apply_side_left(g_left.current);
+    }
+    if (new_right != g_right.current) {
+        g_right.current = new_right;
+        apply_side_right(g_right.current);
+```
+Tutaj można ustawić 
+```C
+g_right.current = new_right * 0.95
+```
+W celu zmniejszenia prędkości silników po np. Prawej stronie autka
+> analogicznie do lewej strony
