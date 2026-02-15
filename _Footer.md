@@ -1,1 +1,1 @@
-###### _© 2026 | Polskie Zakłady Paździerzowe & Skirba Inc. | Wszelkie prawa zastrzeżone_
+###### _© 2026 Polskie Zakłady Paździerzowe & Skirba, Inc. | Wszelkie prawa zastrzeżone_
