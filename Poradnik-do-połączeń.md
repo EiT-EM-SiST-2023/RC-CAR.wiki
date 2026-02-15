@@ -7,9 +7,9 @@
 - Na prawo zasilanie mostków H i stabilizatory napięciowe
 
 ## UWAGA
-Pomiędzy masą `BMS` a `Arduino` włączono rezystor **220 Ω**, **konieczny do działania układu.**
+Pomiędzy masą `BMS` a `Arduino` włączono rezystor **220 Ω**, **nie jest to konieczne do działania układu**
 - Zamiast 220 Ω można dać rezystor o innej wartości np. 50,100 lub 400 Ω itp. 
-Istotne jest to by nie było tam zwarcia.
+Rezystor ten ogranicza prądy wyrównawcze w obwodzie masy.
 
 ## Zasilanie
 Całe urządzenie zasilane jest z 4 akumulatorów litowo-jonowych 13400 podłączonych do stabilizatora `LM7812`.
