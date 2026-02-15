@@ -16,7 +16,8 @@ które **trzeba** zmienić na komendy swojego pilota.
 #define MOTOR_RAMP_STEP_PERCENT   5u   // o ile % zmieniamy przy jednym kroku (chodzi o soft start żeby nie było tego spike prądu)
 #define MOTOR_RAMP_INTERVAL_MS    10u  // co ile ms wykonujemy krok rampy (chodzi o soft start żeby nie było tego spike prądu)
 #define MOTOR_TIMEOUT_MS          250u // po ilu ms bez komendy -> stop (coast) (żeby auto nie odjechało wpizdu jak zgubi pilota)
-
+```
+```
 dla jasności, 5u nie oznacza "5 mikro" ani "5 mikrosekund". To tylko sposób zapisu int'a
 ```
 Pierwsze dwie linijki odpowiadają za tempo przyśpieszania
