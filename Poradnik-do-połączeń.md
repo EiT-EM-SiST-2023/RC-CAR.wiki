@@ -23,6 +23,6 @@ Zasilane bezpośrednio ze stabilizatora napięcia LM7812 i działają w zakresie
 Na pin `Enable` na mostkach podłączone jest 5V ze stabilizatora `LM7805`, w rozwiązaniu przemysłowym logika mostka byłaby zasilana z pinu "5V" na płytce arduino.
 
 ## IR NEC reciever 
-Wyjście z odbiornika ma podłączony rezystor podciągajacy o wartości 20kΩ. Odbiornik pracuje w odwrotnej logice gdzie stan spoczynkowy to 5V na wyjściu.
+Wyjście z odbiornika ma podłączony rezystor podciągajacy o wartości 20kΩ. Odbiornik pracuje w **odwrotnej logice** gdzie stan spoczynkowy to 5V na wyjściu.
 
 
