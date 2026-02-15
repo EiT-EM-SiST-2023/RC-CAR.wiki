@@ -8,18 +8,27 @@ Tutaj znajdują się zmienne ``komend pilota``
 #define CMD_STOP      0x44
 ```
 które **trzeba** zmienić na komendy swojego pilota. 
-- Proces został opisany w ReadMe.md [Co jak nie zna się własnych komend pilota?](https://github.com/EiT-EM-SiST-2023/RC-CAR#idk_subsection)
+- Proces został opisany w ReadMe.md [Co jak nie zna się własnych komend pilota?](https://github.com/EiT-EM-SiST-2023/RC-CAR/blob/main/README.md#co-jak-nie-zna-si%C4%99-w%C5%82asnych-komend-pilota)
 
 ## [motor_control.h](https://github.com/EiT-EM-SiST-2023/RC-CAR/blob/main/motor_control.h)
-Tutaj można edytować tempo przyśpieszania autka
+### Zmiana tempa przyśpieszania Autka
 ```C
 #define MOTOR_RAMP_STEP_PERCENT   5u   // o ile % zmieniamy przy jednym kroku (chodzi o soft start żeby nie było tego spike prądu)
 #define MOTOR_RAMP_INTERVAL_MS    10u  // co ile ms wykonujemy krok rampy (chodzi o soft start żeby nie było tego spike prądu)
 #define MOTOR_TIMEOUT_MS          250u // po ilu ms bez komendy -> stop (coast) (żeby auto nie odjechało wpizdu jak zgubi pilota)
+
+dla jasności, 5u nie oznacza "5 mikro" ani "5 mikrosekund". To tylko sposób zapisu int'a
 ```
 Pierwsze dwie linijki odpowiadają za tempo przyśpieszania
 - Pierwsza linijka opisuje stopniowe zwiększanie przyśpieszenia. Im większa wartość tym większe skoki prędkości co każdą ramkę i zwiększenie przyśpieszenia
   - Ale równocześnie zwiększa to ryzyko przepięć
-- Druga linijka opisuje co ile `us` wykonuje się zwiększenie przyśpieszenia. Im większa wartość tym bardziej oddalone są od siebie ramki zwiększające przyśpieszenie i tym wolniejsze przyśpieszenie
+- Druga linijka opisuje co ile `ms` wykonuje się zwiększenie przyśpieszenia. Im większa wartość tym bardziej oddalone są od siebie ramki zwiększające przyśpieszenie i tym wolniejsze przyśpieszenie
 
-W praktyce dobrze jest mały interwał ramki i małą wartość zwiększania przyśpieszenia z każdą ramką. **To powinno dać najgładsze przyśpieszenie**
+W praktyce dobrzy jest mały interwał ramki `MOTOR_RAMP_STEP_PERCENT` i małą wartość zwiększania przyśpieszenia `MOTOR_RAMP_INTERVAL_MS` z każdą ramką. **To powinno dać najgładsze przyśpieszenie**
+
+### Zamiana kierunku jazdy Autka
+```C
+#define MOTOR_LEFT_INVERT         0u
+#define MOTOR_RIGHT_INVERT        0u
+```
+Jeżeli autko zamiast do przodu jedzie do tyłu, to zamień wartości `0u` na `1u`
