@@ -1,22 +1,5 @@
 ## Spis elementów zalecanych do użycia w projekcie
 
-<html>
-<head>
-	
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 7.6.2.1 (Windows)"/>
-	<style type="text/css">
-		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Calibri"; font-size:x-small }
-		a.comment-indicator:hover + comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em;  } 
-		a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em;  } 
-		comment { display:none;  } 
-	</style>
-	
-</head>
-
-<body>
-
 Manufacturer/Importer | Manufacturer Part Number | QTY | Description | Case | Comment
 -- | -- | -- | -- | -- | --
 Arduino | Arduino Nano | 2 | Mózg | - | -
@@ -33,8 +16,3 @@ Botland.pl | BTS7960 | 2 | Mostek H | - | Do sterowania silnikami
 Aliexpress.com | HW846 | 1 | BMS 4S | - | Zabezpieczenie akumulatorów
 Botland.pl | LM7805 | 1 | Stabilizator 5V | - |  
 Botland.pl | LM7812 | 1 | Stabilizator 12V | - |  
-
-
-</body>
-
-</html>
