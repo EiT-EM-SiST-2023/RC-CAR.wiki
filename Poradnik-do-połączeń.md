@@ -23,4 +23,4 @@ Ma podłączone napięcie 5V na pullup
 
 ## Płytka
 Płytka jest zasilana ze stabilizatora napięcia `LM7805` podłączonego na `output 5V` `Arduino`
-> Nie zaleca się takiego rozwiązania i zmiast tego powinno się zasilić płytkę poprzez `input 7V` 
+> Wykonawca nie zaleca takiego rozwiązania, zamiast tego powinno się zasilać płytkę poprzez pin `V_{in}` z wbudowanym stabilizatorem.
