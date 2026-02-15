@@ -31,7 +31,7 @@ Pierwsze dwie linijki odpowiadają za tempo przyśpieszania
   - Ale równocześnie zwiększa to ryzyko przepięć
 - Druga linijka opisuje co ile `ms` wykonuje się zwiększenie prędkości. Im większa wartość tym bardziej oddalone są od siebie ramki i tym wolniejsze przyśpieszenie
 
-> Najlepiej stosować ***większy** interwał ramki `MOTOR_RAMP_STEP_PERCENT` i ***małą*** wartość zwiększania prędkości `MOTOR_RAMP_INTERVAL_MS` z każdą ramką. To powinno dać najgładsze przyśpieszenie
+> Najlepiej stosować ***większy*** interwał ramki `MOTOR_RAMP_STEP_PERCENT` i ***małą*** wartość zwiększania prędkości `MOTOR_RAMP_INTERVAL_MS` z każdą ramką. To powinno dać najgładsze przyśpieszenie
 
 ### Zamiana kierunku jazdy Autka
 ```C
