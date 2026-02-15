@@ -3,8 +3,8 @@
 <img alt="image" src="https://github.com/user-attachments/assets/081cafd4-546e-4748-a6e2-5ecd979da68c" />
 
 ### Główne części układu:
-- Na lewo moduł zasilający pilot
-- Na prawo moduł `Mostków H`, `Zasilania` i `główne sterowanie układu` 
+- Na lewo moduł zasilający płytkę arduino wraz z detektorem podczerwieni
+- Na prawo zasilanie mostków H i stabilizatory napięciowe
 
 ## UWAGA
 Pomiędzy masą `BMS` a `Arduino` włączono rezystor **220 Ω**, **konieczny do działania układu.**
