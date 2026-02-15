@@ -1,1 +1,1 @@
-###### copyright 2026 | Polskie Zakłady Paździerzowe & Skirba Incorporated | Wszelkie prawa zastrzeżone
+###### _copyright 2026 | Polskie Zakłady Paździerzowe & Skirba Incorporated | Wszelkie prawa zastrzeżone_
