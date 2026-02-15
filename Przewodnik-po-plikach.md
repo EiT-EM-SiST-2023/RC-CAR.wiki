@@ -8,5 +8,5 @@ Tutaj znajdują się zmienne ``komend pilota``
 #define CMD_STOP      0x44
 ```
 które **trzeba** zmienić na komendy swojego pilota. 
-- Proces został opisany w ReadMe.md [tutaj](/EiT-EM-SiST-2023/RC-CAR/cwel)
+- Proces został opisany w ReadMe.md [tutaj](/EiT-EM-SiST-2023/RC-CAR&id=CHUJ)
 
